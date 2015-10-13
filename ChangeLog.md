@@ -1,4 +1,3 @@
-Welcome to the HubDumper wiki!
 
 0.3 ALFA Available functions:
 * pull frames from the queue and write them into log files
